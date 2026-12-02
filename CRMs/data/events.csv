@@ -1,0 +1,7 @@
+id,title,start,end,location,description,capacity,created_by
+1,GDM Movie Night,2026-12-03 19:00,2026-12-03 22:00,GDM Community Center,Free popcorn and a family movie on the big screen.,40,admin
+2,Pool Party,2026-12-06 13:00,2026-12-06 16:00,GDM Aquatic Center,"Music, games and snacks at the pool.",30,admin
+3,Community Garden Day,2026-12-08 09:00,2026-12-08 13:00,GDM Park,Help plant the new garden plots. Tools provided!,25,admin
+4,Book Club,2026-12-11 18:00,2026-12-11 20:00,GDM Public Library,This month: Charlotte's Web.,12,admin
+5,Tech Help Day,2026-12-13 10:00,2026-12-13 13:00,GDM Tech Hub,"Get help with phones, laptops and email.",15,admin
+6,Holiday Craft Night,2026-12-21 17:00,2026-12-21 19:00,GDM Community Center,Make decorations to take home.,20,admin

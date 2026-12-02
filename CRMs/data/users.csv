@@ -1,0 +1,5 @@
+username,password_hash,role,age,points,fees_owed,late_count,banned
+admin,240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9,admin,30,0,0.00,0,False
+graham,d1ffa251181e86b412f184e21535076be33831c5e2eb20710c85347d9cd9001e,user,20,30,0.00,0,False
+dya,06002b6ade3b03a4b3f9cde6044774eced41f85a4fae620e176dafcb2a10be84,user,19,10,1.00,1,False
+maya,3688058a6965c4c8e143d7002afb557fe910657ad819714abb0356c7551c84b7,user,19,20,0.00,0,False
